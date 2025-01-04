@@ -21,3 +21,7 @@ In this wiki, you will find documentation for every implemented verification.
 5. **Provide a detailed explanation of why it is a problem**
 
 6. **Provide examples of the problem and a solution**
+
+Prefer next guideline: 
+- https://plugins.jetbrains.com/docs/intellij/inspections.html
+- https://plugins.jetbrains.com/docs/intellij/writing-short.html
