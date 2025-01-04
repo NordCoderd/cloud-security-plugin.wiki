@@ -1,26 +1,23 @@
-# Welcome to the *infrastructure-security* Wiki!
+# Home
 
-This wiki provides documentation for every implemented verification. Follow these guidelines to maintain clarity and consistency across rules.
+In this wiki, you will find documentation for every implemented verification.
 
----
+## How to Describe Rules
 
-## Guidelines for Describing Rules
+1. **Assign an external ID to each rule**  
+   1.1. The ID should start with a supported prefix and end with “IS” (Infrastructure Security).  
+   - **Dockerfile** → **DFIS**  
+   - **docker-compose** → **DCIS**  
+   1.2. Include the order number in the XXX format, for example: **DFIS-001**.  
+   1.3. Use the external ID in the plugin as well, ensuring better documentation (currently, it is disorganized).
 
-1. **Assign an External ID to Each Rule**  
-   1.1 The ID should start with the supported prefix and end with **IS** (Infrastructure Security).  
-   &nbsp;&nbsp;&bull; **Dockerfile → DFIS**  
-   &nbsp;&nbsp;&bull; **docker-compose → DCIS**  
-   1.2 Follow the prefix with a three-digit order number in **XXX** format.  
-   &nbsp;&nbsp;&bull; Example: **DFIS-001**  
-   1.3 Use the external ID in the plugin as well to keep documentation consistent (since there is currently some disorganization).
+2. **Provide a short title for each implemented verification**  
+   2.1. This short title should be used as a key in the localization bundle along with the external ID.
 
-2. **Provide a Short Title for the Implemented Verification**  
-   2.1 This short title should also be used as a key in the localization bundle alongside the external ID.
+3. **Provide a description of the inspection**
 
-3. **Provide a Description of the Inspection**
+4. **Provide information about the severity**
 
-4. **Provide Information About Severity**
+5. **Provide a detailed explanation of why it is a problem**
 
-5. **Explain in Detail Why It Is a Problem**
-
-6. **Provide Examples of the Problem and a Solution**
+6. **Provide examples of the problem and a solution**
