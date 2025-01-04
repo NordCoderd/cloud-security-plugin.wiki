@@ -1,17 +1,26 @@
-Welcome to the infrastructure-security wiki!
+# Welcome to the *infrastructure-security* Wiki!
 
-There will be documentation for every implemented verification.
+This wiki provides documentation for every implemented verification. Follow these guidelines to maintain clarity and consistency across rules.
 
-How rules should be described:
-1. Give external ID to the rule.
-1.1 ID should starts from the supported prefix, is at the end means Infrastructure Security.
-- Dockerfile - DFIS
-- docker-compose files - DCIS
-1.2 Next there should be order number like DFIS-001 in XXX format.
-1.3 All the external id should be used in the plugin too for better documentation, currently there is a chaos.
-2. Provide short title for the implemented verification.
-2.1 Short title should be used as a key in the localization bundle with external id.
-3. Provide description of the inspection.
-4. Provide information about severity.
-5. Provide detailed explanation why it is problem.
-6. Provide examples of the problem and solution.
+---
+
+## Guidelines for Describing Rules
+
+1. **Assign an External ID to Each Rule**  
+   1.1 The ID should start with the supported prefix and end with **IS** (Infrastructure Security).  
+   &nbsp;&nbsp;&bull; **Dockerfile → DFIS**  
+   &nbsp;&nbsp;&bull; **docker-compose → DCIS**  
+   1.2 Follow the prefix with a three-digit order number in **XXX** format.  
+   &nbsp;&nbsp;&bull; Example: **DFIS-001**  
+   1.3 Use the external ID in the plugin as well to keep documentation consistent (since there is currently some disorganization).
+
+2. **Provide a Short Title for the Implemented Verification**  
+   2.1 This short title should also be used as a key in the localization bundle alongside the external ID.
+
+3. **Provide a Description of the Inspection**
+
+4. **Provide Information About Severity**
+
+5. **Explain in Detail Why It Is a Problem**
+
+6. **Provide Examples of the Problem and a Solution**
